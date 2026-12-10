@@ -2,7 +2,7 @@
   "slug": "autonomous-mint",
   "name": "Autonomous Mint",
   "kind": "agent",
-  "description": "Design a bounded agent policy for issuing collectibles without surrendering owner control.",
+  "description": "Static browser tool that turns key: value lines describing an agent (name, endpoint, capabilities) into a SHA-256 hashed JSON envelope and measures it against Solana's 4,096-byte transaction v1 limit. It enforces no mint policy and mints nothing. Runs locally.",
   "chain": "Solana",
   "transactionVersion": 1,
   "maxTransactionBytes": 4096,

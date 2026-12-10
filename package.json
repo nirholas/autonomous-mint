@@ -1,6 +1,28 @@
 {
   "name": "autonomous-mint",
   "version": "0.1.0",
+  "description": "Static browser tool that turns key: value lines describing an agent (name, endpoint, capabilities) into a SHA-256 hashed JSON envelope and measures it against Solana's 4,096-byte transaction v1 limit. It enforces no mint policy and mints nothing. Runs locally.",
+  "keywords": [
+    "ai-agents",
+    "agent-profile",
+    "solana",
+    "transaction-v1",
+    "json",
+    "sha256",
+    "wallet-standard",
+    "web-crypto",
+    "static-site",
+    "browser-tool"
+  ],
+  "homepage": "https://nirholas.github.io/autonomous-mint/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/nirholas/autonomous-mint.git"
+  },
+  "bugs": {
+    "url": "https://github.com/nirholas/autonomous-mint/issues"
+  },
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {

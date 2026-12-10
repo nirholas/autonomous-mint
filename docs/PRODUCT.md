@@ -2,13 +2,13 @@
 
 ## Job to be done
 
-Design a bounded agent policy for issuing collectibles without surrendering owner control.
+Turn `key: value` lines describing an agent into a hashed JSON envelope (an `agent` object plus a fixed `owner` label) and show how it sizes against the 4,096-byte Solana transaction v1 limit. It enforces no mint policy and mints nothing.
 
 ## User flow
 
 1. Connect a Wallet Standard wallet to identify the creator and inspect v1 support.
 2. Edit the supplied agent example.
-3. Generate a deterministic `txv1-labs/1` artifact with a SHA-256 content digest.
+3. Generate a `txv1-labs/1` artifact with a SHA-256 content digest.
 4. Inspect encoded bytes, predicted v1 parts, and transaction savings over legacy.
 5. Copy or download the artifact for review and later publication.
 
@@ -22,4 +22,4 @@ This release is safe to deploy as a non-custodial generator. It does not claim t
 
 ## Growth loop
 
-Every downloaded artifact includes the product slug and a deterministic content hash. A future verified gallery can index successful transactions, reassemble multipart records, and issue a share card without central custody.
+Every downloaded artifact includes the product slug and a SHA-256 content hash. A future verified gallery can index successful transactions, reassemble multipart records, and issue a share card without central custody.
